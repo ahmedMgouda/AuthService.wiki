@@ -33,4 +33,3 @@ if (userPermissions.Contains(requirement.Permission, StringComparer.OrdinalIgnor
 ```
 
 ✅ If the user **has the required permission**, authorization **succeeds**.  
-✅ A **success message** is logged for tracking.  
